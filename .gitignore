@@ -1,0 +1,18 @@
+# MATLAB autosave and temporary files
+*.asv
+*.m~
+*.autosave
+
+# Simulation outputs (regenerate with the driver scripts)
+results/
+quick_results/
+
+# MATLAB project and compiled artifacts
+*.mex*
+slprj/
+codegen/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
