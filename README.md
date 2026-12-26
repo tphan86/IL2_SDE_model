@@ -10,10 +10,10 @@ The code works with the nondimensionalized Itô system (system (4) of the paper)
 
 $$
 \begin{aligned}
-dI &= (\beta C_1-\mu_0 I+s)\,dt,\\
-dC_1 &= (k_1C_1T-\mu_1C_1)\,dt+\tau_1C_1T\,dW_1,\\
-dC_2 &= \Big(k_2C_2T+\frac{\sigma C_2 I}{g+I}-\mu_2C_2\Big)dt+\frac{\tau_2C_2 I}{g+I}\,dW_2,\\
-dT &= \big[T(1-T)-aC_2T\big]\,dt,
+dI &= (\beta C_1-\mu_0 I+s)\ dt,\\
+dC_1 &= (k_1C_1T-\mu_1C_1)\ dt+\tau_1C_1T\ dW_1,\\
+dC_2 &= \Big(k_2C_2T+\frac{\sigma C_2 I}{g+I}-\mu_2C_2\Big)dt+\frac{\tau_2C_2 I}{g+I}\ dW_2,\\
+dT &= \big[T(1-T)-aC_2T\big]\ dt,
 \end{aligned}
 $$
 
